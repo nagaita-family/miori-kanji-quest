@@ -1931,7 +1931,7 @@ const KANJI_PACKS = [
     "shortLabel": "漢字14 書く",
     "source": "2026-11-19受領写真／光3・下31〜33／上段「14 書く」①〜⑩",
     "addedAt": "2026-11-19",
-    "status": "current",
+    "status": "past",
     "schoolTest": [
       [
         {
@@ -2351,6 +2351,411 @@ const KANJI_PACKS = [
         ]
       }
     ]
+  },
+  {
+    "id": "2026-11-29-kanji18-p42",
+    "label": "ぐんぐん下17・18／漢字18・書く①〜⑩",
+    "shortLabel": "下18 書く",
+    "source": "2026-11-29受領写真のMuse転記／光3・下33〜42（写真タブ）／上段「18 書く」①〜⑩",
+    "addedAt": "2026-11-29",
+    "status": "current",
+    "schoolTest": [
+      [
+        {
+          "text": "にもつ",
+          "lineType": "straight",
+          "answer": "荷物"
+        },
+        {
+          "text": "をまとめる。"
+        }
+      ],
+      [
+        {
+          "text": "ルールを"
+        },
+        {
+          "text": "まもる",
+          "lineType": "wavy",
+          "answer": "守る",
+          "kanji": "守",
+          "okuri": "る"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      [
+        {
+          "text": "やく",
+          "lineType": "straight",
+          "answer": "役"
+        },
+        {
+          "text": "わりをはたす。"
+        }
+      ],
+      [
+        {
+          "text": "る"
+        },
+        {
+          "text": "すばん",
+          "lineType": "straight",
+          "answer": "守番"
+        },
+        {
+          "text": "をたのまれる。"
+        }
+      ],
+      [
+        {
+          "text": "やきゅう",
+          "lineType": "straight",
+          "answer": "野球"
+        },
+        {
+          "text": "の"
+        },
+        {
+          "text": "しゅ",
+          "lineType": "straight",
+          "answer": "守"
+        },
+        {
+          "text": "び。"
+        }
+      ],
+      [
+        {
+          "text": "さんすう",
+          "lineType": "straight",
+          "answer": "算数"
+        },
+        {
+          "text": "の"
+        },
+        {
+          "text": "べんきょう",
+          "lineType": "straight",
+          "answer": "勉強"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      [
+        {
+          "text": "しゃしん",
+          "lineType": "straight",
+          "answer": "写真"
+        },
+        {
+          "text": "をとる。"
+        }
+      ],
+      [
+        {
+          "text": "スープの"
+        },
+        {
+          "text": "あじ",
+          "lineType": "straight",
+          "answer": "味"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      [
+        {
+          "text": "はなしあい",
+          "lineType": "wavy",
+          "answer": "話し合い",
+          "kanji": "話合",
+          "kana": "しい"
+        },
+        {
+          "text": "が"
+        },
+        {
+          "text": "しんこう",
+          "lineType": "straight",
+          "answer": "進行"
+        },
+        {
+          "text": "する。"
+        }
+      ],
+      [
+        {
+          "text": "よむ",
+          "lineType": "wavy",
+          "answer": "読む",
+          "kanji": "読",
+          "okuri": "む"
+        },
+        {
+          "text": "ほん",
+          "lineType": "straight",
+          "answer": "本"
+        },
+        {
+          "text": "を"
+        },
+        {
+          "text": "きめる",
+          "lineType": "wavy",
+          "answer": "決める",
+          "kanji": "決",
+          "okuri": "める"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    ],
+    "bonusWords": [],
+    "bonusNote": "下段は依頼により対象外。下17の範囲表は未入手、届き次第追補。",
+    "stages": [
+      {
+        "reading": "にもつ",
+        "readingParts": [
+          "に",
+          "もつ"
+        ],
+        "before": "",
+        "after": "をまとめる。",
+        "answer": "荷物",
+        "icon": "🎒",
+        "targetType": "core",
+        "chars": [
+          {
+            "char": "荷",
+            "secret": "草かんむりの下に何。",
+            "memory": "草かんむりの下に何。",
+            "clue": "草かんむりの下に何。"
+          },
+          {
+            "char": "物",
+            "secret": "左はうしへん、右は勿。",
+            "memory": "左はうしへん、右は勿。",
+            "clue": "左はうしへん、右は勿。"
+          }
+        ]
+      },
+      {
+        "reading": "まも",
+        "readingParts": [
+          "まも"
+        ],
+        "before": "ルールを",
+        "after": "。",
+        "answer": "守",
+        "icon": "🛡️",
+        "targetType": "core",
+        "okuri": "る",
+        "okuriChoices": [
+          "る",
+          "り",
+          "れる"
+        ],
+        "chars": [
+          {
+            "char": "守",
+            "secret": "うかんむりの下に寸。",
+            "memory": "うかんむりの下に寸。",
+            "clue": "うかんむりの下に寸。"
+          }
+        ]
+      },
+      {
+        "reading": "やく",
+        "readingParts": [
+          "やく"
+        ],
+        "before": "",
+        "after": "わりをはたす。",
+        "answer": "役",
+        "icon": "🎭",
+        "targetType": "core",
+        "chars": [
+          {
+            "char": "役",
+            "secret": "左はぎょうにんべん、右は殳。",
+            "memory": "左はぎょうにんべん、右は殳。",
+            "clue": "左はぎょうにんべん、右は殳。"
+          }
+        ]
+      },
+      {
+        "reading": "すばん",
+        "readingParts": [
+          "す",
+          "ばん"
+        ],
+        "before": "る",
+        "after": "をたのまれる。",
+        "answer": "守番",
+        "icon": "🏠",
+        "targetType": "core",
+        "chars": [
+          {
+            "char": "守",
+            "secret": "うかんむりの下に寸。",
+            "memory": "うかんむりの下に寸。",
+            "clue": "うかんむりの下に寸。"
+          },
+          {
+            "char": "番",
+            "secret": "上の形と下の田を見よう。",
+            "memory": "上の形と下の田を見よう。",
+            "clue": "上の形と下の田を見よう。"
+          }
+        ]
+      },
+      {
+        "reading": "しゅ",
+        "readingParts": [
+          "しゅ"
+        ],
+        "before": "野球の",
+        "after": "び。",
+        "answer": "守",
+        "icon": "⚾",
+        "targetType": "core",
+        "chars": [
+          {
+            "char": "守",
+            "secret": "うかんむりの下に寸。",
+            "memory": "うかんむりの下に寸。",
+            "clue": "うかんむりの下に寸。"
+          }
+        ]
+      },
+      {
+        "reading": "べんきょう",
+        "readingParts": [
+          "べん",
+          "きょう"
+        ],
+        "before": "算数の",
+        "after": "。",
+        "answer": "勉強",
+        "icon": "📚",
+        "targetType": "core",
+        "chars": [
+          {
+            "char": "勉",
+            "secret": "左は免、右は力。",
+            "memory": "左は免、右は力。",
+            "clue": "左は免、右は力。"
+          },
+          {
+            "char": "強",
+            "secret": "左は弓、右は上の形と虫。",
+            "memory": "左は弓、右は上の形と虫。",
+            "clue": "左は弓、右は上の形と虫。"
+          }
+        ]
+      },
+      {
+        "reading": "しゃしん",
+        "readingParts": [
+          "しゃ",
+          "しん"
+        ],
+        "before": "",
+        "after": "をとる。",
+        "answer": "写真",
+        "icon": "📷",
+        "targetType": "core",
+        "chars": [
+          {
+            "char": "写",
+            "secret": "わかんむりの下の形を見よう。",
+            "memory": "わかんむりの下の形を見よう。",
+            "clue": "わかんむりの下の形を見よう。"
+          },
+          {
+            "char": "真",
+            "secret": "上は十、下の横線と八の形。",
+            "memory": "上は十、下の横線と八の形。",
+            "clue": "上は十、下の横線と八の形。"
+          }
+        ]
+      },
+      {
+        "reading": "あじ",
+        "readingParts": [
+          "あじ"
+        ],
+        "before": "スープの",
+        "after": "。",
+        "answer": "味",
+        "icon": "🥣",
+        "targetType": "core",
+        "chars": [
+          {
+            "char": "味",
+            "secret": "左は口、右は未。",
+            "memory": "左は口、右は未。",
+            "clue": "左は口、右は未。"
+          }
+        ]
+      },
+      {
+        "reading": "しんこう",
+        "readingParts": [
+          "しん",
+          "こう"
+        ],
+        "before": "話し合いが",
+        "after": "する。",
+        "answer": "進行",
+        "icon": "💬",
+        "targetType": "core",
+        "chars": [
+          {
+            "char": "進",
+            "secret": "しんにょうと隹の形。",
+            "memory": "しんにょうと隹の形。",
+            "clue": "しんにょうと隹の形。"
+          },
+          {
+            "char": "行",
+            "secret": "左はぎょうにんべん、右の横線とたて線。",
+            "memory": "左はぎょうにんべん、右の横線とたて線。",
+            "clue": "左はぎょうにんべん、右の横線とたて線。"
+          }
+        ]
+      },
+      {
+        "reading": "き",
+        "readingParts": [
+          "き"
+        ],
+        "before": "読む本を",
+        "after": "。",
+        "answer": "決",
+        "icon": "📖",
+        "targetType": "core",
+        "okuri": "める",
+        "okuriChoices": [
+          "める",
+          "まる",
+          "る"
+        ],
+        "chars": [
+          {
+            "char": "決",
+            "secret": "左はさんずい、右は夬。",
+            "memory": "左はさんずい、右は夬。",
+            "clue": "左はさんずい、右は夬。"
+          }
+        ]
+      }
+    ]
   }
 ];
 
@@ -2378,7 +2783,7 @@ const KANJI_TEST_HISTORY = [
 
 window.MIORI_KANJI_TEST_HISTORY = KANJI_TEST_HISTORY;
 
-let CURRENT_KANJI_PACK_ID = '2026-11-19-kanji14-p31';
+let CURRENT_KANJI_PACK_ID = '2026-11-29-kanji18-p42';
 let ACTIVE_KANJI_PACK_ID = CURRENT_KANJI_PACK_ID;
 
 function kanjiPackById(id){
