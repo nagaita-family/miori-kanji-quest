@@ -118,7 +118,11 @@ body.batchWriteV221 .helpDock{display:none}
     const pane=document.querySelector('#challengeScreen .writingPane');
     const shell=document.querySelector('#challengeScreen .canvasShell');
     const status=$('statusLine');
-    if(pane&&shell&&status&&shell.parentElement!==pane)pane.insertBefore(shell,status);
+    if(pane&&shell&&shell.parentElement!==pane){
+      // The control rail may have moved the status node; never use a foreign DOM anchor.
+      if(status?.parentElement===pane)pane.insertBefore(shell,status);
+      else pane.appendChild(shell);
+    }
     return shell;
   }
 
@@ -131,7 +135,13 @@ body.batchWriteV221 .helpDock{display:none}
     const pane=document.querySelector('#challengeScreen .writingPane');
     const shell=parkCanvasV221();const prompt=$('charPrompt');
     resetCanvasSizeV221();
-    if(pane&&shell&&prompt)prompt.insertAdjacentElement('afterend',shell);
+    if(pane&&prompt&&prompt.parentElement!==pane)pane.appendChild(prompt);
+    if(pane&&shell&&prompt?.parentElement===pane)prompt.insertAdjacentElement('afterend',shell);
+    if(pane){
+      const status=$('statusLine'),actions=document.querySelector('#challengeScreen .writeActions'),help=document.querySelector('#challengeScreen .helpDock');
+      for(const node of [status,actions,help])if(node&&node.parentElement!==pane)pane.appendChild(node);
+    }
+    $('preOkuriV234')?.remove();
     document.body.classList.remove('paperModeV220','batchWriteV221');
     const paper=$('paperPracticeV220');if(paper)paper.hidden=true;
     const help=$('helpDock');if(help)help.hidden=false;

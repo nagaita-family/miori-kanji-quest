@@ -73,4 +73,22 @@ assert.match(release,/app-v297-daily-practice\.js\?v=2971/);
 assert.match(release,/app-v298-word-drill\.js\?v=2981/);
 assert.match(index,/app-v240-release\.js\?v=3022/);
 assert.match(index,/app-v236-school-test\.js\?v=20261017-stroke-fit2/);
+
+const paper=read('app-v220-patch.js'),rail=read('app-v222-patch.js'),suffix=read('app-v234-stability.js');
+// Exercise the actual parking helper against a DOM that rejects foreign reference nodes.
+const parkSource=paper.slice(paper.indexOf('  function parkCanvasV221(){'),paper.indexOf('  function resetCanvasSizeV221(){'));
+const pane={appendChild(node){node.parentElement=this;},insertBefore(node,anchor){assert.equal(anchor.parentElement,this,'insertBefore must use a child');node.parentElement=this;}};
+const shell={parentElement:{}},status={parentElement:{}};
+const dom=vm.createContext({document:{querySelector(s){return s.endsWith('.writingPane')?pane:shell;}},$:()=>status});
+vm.runInContext(parkSource+';parkCanvasV221();',dom);
+assert.equal(shell.parentElement,pane,'Canvas returns safely from the previous paper even while status is in the rail');
+shell.parentElement={};status.parentElement=pane;
+vm.runInContext('parkCanvasV221();',dom);
+assert.equal(shell.parentElement,pane);
+assert.doesNotMatch(rail,/rail(?:Prompt|Status)MountV222'\)\.appendChild\((?:prompt|status)\)/,'Never move legacy DOM anchors into rail');
+assert.match(rail,/railOkuriMountV304/);
+assert.match(suffix,/const mount=\$\('railOkuriMountV304'\)\|\|unit/);
+assert.match(daily,/helpDock\{flex:0 0 auto;max-height:none!important/,'No fixed 66px clipping of multi-character hints');
+assert.match(daily,/practiceRailV222\{[^}]*overflow-y:auto!important/,'Controls can scroll independently on short screens');
+
 console.log('PASS daily five, optional stroke review, whole-word repeated note, landscape, and cache keys');

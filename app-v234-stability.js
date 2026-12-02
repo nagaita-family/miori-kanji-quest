@@ -82,6 +82,7 @@ body.paperModeV220 #checkBtn:not(:disabled){opacity:1!important;pointer-events:a
     const stage=stageNow();
     if(!stage?.okuri||!document.body.classList.contains('paperModeV220')||document.body.classList.contains('weeklyTestModeV20'))return;
     const unit=document.querySelector('.paperOkuriUnitV221');if(!unit)return;
+    const mount=$('railOkuriMountV304')||unit;
     preparing=true;
     try{
       document.getElementById('preOkuriV233')?.remove();
@@ -90,10 +91,10 @@ body.paperModeV220 #checkBtn:not(:disabled){opacity:1!important;pointer-events:a
       if(!host){
         host=document.createElement('div');host.id='preOkuriV234';host.className='preOkuriV234';
         host.innerHTML=`<div class="label">〰 送り仮名もいっしょに答えよう</div><div class="choices">${suffixChoices(stage).map(x=>`<button type="button" data-okuri="${esc(x)}">${esc(x)}</button>`).join('')}</div><div class="feedback">漢字を書いて、送り仮名も選んでから「判定」</div>`;
-        unit.appendChild(host);
+        mount.appendChild(host);
         const st=okuriStat(stage);st.seen++;st.last=Date.now();persist();
         host.querySelectorAll('button').forEach(btn=>btn.addEventListener('click',()=>chooseOkuri(btn.dataset.okuri||'',btn,host)));
-      }else if(host.parentElement!==unit){unit.appendChild(host);}
+      }else if(host.parentElement!==mount){mount.appendChild(host);}
       setCheckReady();
     } finally {preparing=false;}
   }

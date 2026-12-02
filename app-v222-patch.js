@@ -40,7 +40,10 @@ body.paperModeV220 .paperOkuriBoxV221{width:clamp(155px,23vh,200px)!important;he
 body.paperModeV220 .paperOkuriReadingV221{right:-40px!important;font-size:clamp(12px,1.7vh,15px)!important}
 body.paperModeV220 .paperFootV221{display:none!important}
 
-.practiceRailV222{height:100%;min-height:0;background:#fff;border:1px solid #dfe6ee;border-radius:18px;box-shadow:0 9px 24px rgba(55,76,102,.09);padding:14px;display:flex;flex-direction:column;gap:10px;overflow:hidden}
+.practiceRailV222{height:100%;min-height:0;background:#fff;border:1px solid #dfe6ee;border-radius:18px;box-shadow:0 9px 24px rgba(55,76,102,.09);padding:14px;display:flex;flex-direction:column;gap:10px;overflow-y:auto;overflow-x:hidden}
+body:not(.paperModeV220) #practiceRailV222{display:none!important}
+.practiceRailV222>div{flex:0 0 auto;min-width:0}
+#railOkuriMountV304:empty{display:none}
 .practiceRailHeadV222{display:flex;justify-content:space-between;align-items:center;gap:8px;padding-bottom:9px;border-bottom:1px solid #e7edf4}.practiceRailHeadV222 b{font-size:17px}.practiceRailHeadV222 span{font-size:11px;color:#76869a;font-weight:800}
 .practiceRailV222 .charPrompt{margin:0!important;font-size:15px!important;text-align:left;background:#f5f8ff;border-radius:13px;padding:10px 11px;color:#33455f!important}
 .practiceRailV222 .statusLine{width:auto!important;min-height:0!important;margin:0!important;padding:9px 10px;border-radius:12px;background:#fff9e8;text-align:left;font-size:13px;line-height:1.4}
@@ -88,12 +91,14 @@ body.batchWriteV221 .batchHintBtnV222{display:block}
     let rail=$('practiceRailV222');
     if(!rail){
       rail=document.createElement('aside');rail.id='practiceRailV222';rail.className='practiceRailV222';
-      rail.innerHTML=`<div class="practiceRailHeadV222"><b>✏️ 書く・たしかめる</b><span>問題は左</span></div><div id="railPromptMountV222"></div><div id="railStatusMountV222"></div><div id="railActionsMountV222"></div><div id="railHelpMountV222"></div>`;
+      rail.innerHTML=`<div class="practiceRailHeadV222"><b>✏️ 書く・たしかめる</b><span>問題は左</span></div><div id="railPromptMountV222"></div><div id="railStatusMountV222"></div><div id="railOkuriMountV304"></div><div id="railActionsMountV222"></div><div id="railHelpMountV222"></div>`;
       layout.appendChild(rail);
     }
     const prompt=$('charPrompt'),status=$('statusLine'),actions=document.querySelector('#challengeScreen .writeActions'),help=document.querySelector('#challengeScreen .helpDock');
-    if(prompt)$('railPromptMountV222').appendChild(prompt);
-    if(status)$('railStatusMountV222').appendChild(status);
+    // v223 mirrors the original nodes. Keep anchors in the writing pane at all times.
+    const pane=layout.querySelector('.writingPane');
+    if(pane&&prompt&&prompt.parentElement!==pane)pane.appendChild(prompt);
+    if(pane&&status&&status.parentElement!==pane)pane.appendChild(status);
     if(actions)$('railActionsMountV222').appendChild(actions);
     if(help){
       $('railHelpMountV222').appendChild(help);
