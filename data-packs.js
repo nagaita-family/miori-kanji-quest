@@ -2358,7 +2358,7 @@ const KANJI_PACKS = [
     "shortLabel": "下18 書く",
     "source": "2026-11-29受領写真のMuse転記／光3・下33〜42（写真タブ）／上段「18 書く」①〜⑩",
     "addedAt": "2026-11-29",
-    "status": "current",
+    "status": "past",
     "schoolTest": [
       [
         {
@@ -2756,6 +2756,442 @@ const KANJI_PACKS = [
         ]
       }
     ]
+  },
+  {
+    "id": "2026-12-02-kanji22-p55",
+    "label": "ぐんぐん下22／漢字22・書く①〜⑩",
+    "shortLabel": "下22 書く",
+    "source": "2026-12-02受領写真／光3・下43〜55（写真タブ）／上段「22 書く」①〜⑩／すがたをかえるだいず・食べ物のひみつを教えます",
+    "addedAt": "2026-12-02",
+    "status": "current",
+    "schoolTest": [
+      [
+        {
+          "text": "だいず",
+          "lineType": "straight",
+          "answer": "大豆"
+        },
+        {
+          "text": "が"
+        },
+        {
+          "text": "はいった",
+          "lineType": "wavy",
+          "answer": "入った",
+          "kanji": "入",
+          "okuri": "った"
+        },
+        {
+          "text": "しょくひん",
+          "lineType": "straight",
+          "answer": "食品"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      [
+        {
+          "text": "じょうぶに"
+        },
+        {
+          "text": "そだつ",
+          "lineType": "wavy",
+          "answer": "育つ",
+          "kanji": "育",
+          "okuri": "つ"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      [
+        {
+          "text": "しょうか",
+          "lineType": "straight",
+          "answer": "消化"
+        },
+        {
+          "text": "によい"
+        },
+        {
+          "text": "しょくじ",
+          "lineType": "straight",
+          "answer": "食事"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      [
+        {
+          "text": "はこから"
+        },
+        {
+          "text": "とり",
+          "lineType": "wavy",
+          "answer": "取り",
+          "kanji": "取",
+          "okuri": "り"
+        },
+        {
+          "text": "だす",
+          "lineType": "wavy",
+          "answer": "出す",
+          "kanji": "出",
+          "okuri": "す"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      [
+        {
+          "text": "はな",
+          "lineType": "straight",
+          "answer": "花"
+        },
+        {
+          "text": "がさく"
+        },
+        {
+          "text": "じき",
+          "lineType": "straight",
+          "answer": "時期"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      [
+        {
+          "text": "はたけ",
+          "lineType": "straight",
+          "answer": "畑"
+        },
+        {
+          "text": "に"
+        },
+        {
+          "text": "みず",
+          "lineType": "straight",
+          "answer": "水"
+        },
+        {
+          "text": "をまく。"
+        }
+      ],
+      [
+        {
+          "text": "はじめと"
+        },
+        {
+          "text": "おわり",
+          "lineType": "wavy",
+          "answer": "終わり",
+          "kanji": "終",
+          "okuri": "わり"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      [
+        {
+          "text": "まめ",
+          "lineType": "straight",
+          "answer": "豆"
+        },
+        {
+          "text": "まきをする。"
+        }
+      ],
+      [
+        {
+          "text": "こころ",
+          "lineType": "straight",
+          "answer": "心"
+        },
+        {
+          "text": "を"
+        },
+        {
+          "text": "はぐくむ",
+          "lineType": "wavy",
+          "answer": "育む",
+          "kanji": "育",
+          "okuri": "む"
+        },
+        {
+          "text": "。"
+        }
+      ],
+      [
+        {
+          "text": "ひ",
+          "lineType": "straight",
+          "answer": "火"
+        },
+        {
+          "text": "が"
+        },
+        {
+          "text": "きえる",
+          "lineType": "wavy",
+          "answer": "消える",
+          "kanji": "消",
+          "okuri": "える"
+        },
+        {
+          "text": "。"
+        }
+      ]
+    ],
+    "bonusWords": [],
+    "bonusNote": "下段「ほかの言葉にチャレンジ！」は対象外。",
+    "stages": [
+      {
+        "reading": "だいず",
+        "readingParts": [
+          "だい",
+          "ず"
+        ],
+        "before": "",
+        "after": "が入った食品。",
+        "answer": "大豆",
+        "icon": "🫘",
+        "targetType": "core",
+        "chars": [
+          {
+            "char": "大",
+            "secret": "横画と左はらい、右はらい。",
+            "memory": "横画と左はらい、右はらい。",
+            "clue": "横画と左はらい、右はらい。"
+          },
+          {
+            "char": "豆",
+            "secret": "横線、口、下の二つの点と横線。",
+            "memory": "横線、口、下の二つの点と横線。",
+            "clue": "横線、口、下の二つの点と横線。"
+          }
+        ]
+      },
+      {
+        "reading": "そだ",
+        "readingParts": [
+          "そだ"
+        ],
+        "before": "じょうぶに",
+        "after": "。",
+        "answer": "育",
+        "icon": "🌱",
+        "targetType": "core",
+        "okuri": "つ",
+        "okuriChoices": [
+          "つ",
+          "てる",
+          "ち"
+        ],
+        "chars": [
+          {
+            "char": "育",
+            "secret": "上の形と下の月を見よう。",
+            "memory": "上の形と下の月を見よう。",
+            "clue": "上の形と下の月を見よう。"
+          }
+        ]
+      },
+      {
+        "reading": "しょうか",
+        "readingParts": [
+          "しょう",
+          "か"
+        ],
+        "before": "",
+        "after": "によい食事。",
+        "answer": "消化",
+        "icon": "🍚",
+        "targetType": "core",
+        "chars": [
+          {
+            "char": "消",
+            "secret": "左はさんずい、右は肖。",
+            "memory": "左はさんずい、右は肖。",
+            "clue": "左はさんずい、右は肖。"
+          },
+          {
+            "char": "化",
+            "secret": "左はにんべん、右はヒ。",
+            "memory": "左はにんべん、右はヒ。",
+            "clue": "左はにんべん、右はヒ。"
+          }
+        ]
+      },
+      {
+        "reading": "と",
+        "readingParts": [
+          "と"
+        ],
+        "before": "はこから",
+        "after": "出す。",
+        "answer": "取",
+        "icon": "📦",
+        "targetType": "core",
+        "okuri": "り",
+        "okuriChoices": [
+          "り",
+          "る",
+          "れ"
+        ],
+        "chars": [
+          {
+            "char": "取",
+            "secret": "左は耳、右は又。",
+            "memory": "左は耳、右は又。",
+            "clue": "左は耳、右は又。"
+          }
+        ]
+      },
+      {
+        "reading": "じき",
+        "readingParts": [
+          "じ",
+          "き"
+        ],
+        "before": "花がさく",
+        "after": "。",
+        "answer": "時期",
+        "icon": "🌸",
+        "targetType": "core",
+        "chars": [
+          {
+            "char": "時",
+            "secret": "左は日、右は寺。",
+            "memory": "左は日、右は寺。",
+            "clue": "左は日、右は寺。"
+          },
+          {
+            "char": "期",
+            "secret": "左は其、右は月。",
+            "memory": "左は其、右は月。",
+            "clue": "左は其、右は月。"
+          }
+        ]
+      },
+      {
+        "reading": "はたけ",
+        "readingParts": [
+          "はたけ"
+        ],
+        "before": "",
+        "after": "に水をまく。",
+        "answer": "畑",
+        "icon": "🌿",
+        "targetType": "core",
+        "chars": [
+          {
+            "char": "畑",
+            "secret": "左は火、右は田。",
+            "memory": "左は火、右は田。",
+            "clue": "左は火、右は田。"
+          }
+        ]
+      },
+      {
+        "reading": "お",
+        "readingParts": [
+          "お"
+        ],
+        "before": "はじめと",
+        "after": "。",
+        "answer": "終",
+        "icon": "🏁",
+        "targetType": "core",
+        "okuri": "わり",
+        "okuriChoices": [
+          "わり",
+          "り",
+          "える"
+        ],
+        "chars": [
+          {
+            "char": "終",
+            "secret": "左はいとへん、右は冬。",
+            "memory": "左はいとへん、右は冬。",
+            "clue": "左はいとへん、右は冬。"
+          }
+        ]
+      },
+      {
+        "reading": "まめ",
+        "readingParts": [
+          "まめ"
+        ],
+        "before": "",
+        "after": "まきをする。",
+        "answer": "豆",
+        "icon": "🫘",
+        "targetType": "core",
+        "chars": [
+          {
+            "char": "豆",
+            "secret": "横線、口、下の二つの点と横線。",
+            "memory": "横線、口、下の二つの点と横線。",
+            "clue": "横線、口、下の二つの点と横線。"
+          }
+        ]
+      },
+      {
+        "reading": "はぐく",
+        "readingParts": [
+          "はぐく"
+        ],
+        "before": "心を",
+        "after": "。",
+        "answer": "育",
+        "icon": "💗",
+        "targetType": "core",
+        "okuri": "む",
+        "okuriChoices": [
+          "む",
+          "くむ",
+          "つ"
+        ],
+        "chars": [
+          {
+            "char": "育",
+            "secret": "上の形と下の月を見よう。",
+            "memory": "上の形と下の月を見よう。",
+            "clue": "上の形と下の月を見よう。"
+          }
+        ]
+      },
+      {
+        "reading": "き",
+        "readingParts": [
+          "き"
+        ],
+        "before": "火が",
+        "after": "。",
+        "answer": "消",
+        "icon": "🔥",
+        "targetType": "core",
+        "okuri": "える",
+        "okuriChoices": [
+          "える",
+          "る",
+          "す"
+        ],
+        "chars": [
+          {
+            "char": "消",
+            "secret": "左はさんずい、右は肖。",
+            "memory": "左はさんずい、右は肖。",
+            "clue": "左はさんずい、右は肖。"
+          }
+        ]
+      }
+    ]
   }
 ];
 
@@ -2783,7 +3219,7 @@ const KANJI_TEST_HISTORY = [
 
 window.MIORI_KANJI_TEST_HISTORY = KANJI_TEST_HISTORY;
 
-let CURRENT_KANJI_PACK_ID = '2026-11-29-kanji18-p42';
+let CURRENT_KANJI_PACK_ID = '2026-12-02-kanji22-p55';
 let ACTIVE_KANJI_PACK_ID = CURRENT_KANJI_PACK_ID;
 
 function kanjiPackById(id){

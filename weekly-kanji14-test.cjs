@@ -9,9 +9,9 @@ const ctx=vm.createContext({window:{},console,document:{
 const run=expression=>vm.runInContext(expression,ctx);
 for(const file of ['data-v10.js','data-v11-patch.js','data-packs.js'])run(read(file));
 const id='2026-11-19-kanji14-p31';
-assert.equal(run('CURRENT_KANJI_PACK_ID'),'2026-11-29-kanji18-p42');
-assert.equal(run('ACTIVE_KANJI_PACK_ID'),'2026-11-29-kanji18-p42');
-assert.equal(run('KANJI_PACKS.length'),12);
+assert.equal(run('CURRENT_KANJI_PACK_ID'),'2026-12-02-kanji22-p55');
+assert.equal(run('ACTIVE_KANJI_PACK_ID'),'2026-12-02-kanji22-p55');
+assert.equal(run('KANJI_PACKS.length'),13);
 run("CURRENT_KANJI_PACK_ID='2026-11-19-kanji14-p31';useKanjiPack(CURRENT_KANJI_PACK_ID)");
 const pack=JSON.parse(run('JSON.stringify(currentKanjiPack())'));
 assert.equal(pack.status,'past');
@@ -78,7 +78,7 @@ assert.match(school,/body.style.overflow='auto'/,'Overflow fallback must not cli
 assert.match(school,/schoolControlV236\{grid-column:1;grid-row:2/,
  'Landscape controls must stay on the lower row');
 const index=read('index.html');
-assert.match(index,/data-packs\.js\?v=20261114-ch10-deployfix&amp;fix=20261129-kanji18/);
-assert.match(index,/pwa-update-v303\.js\?v=20261114-ch10-deployfix&amp;fix=20261116&amp;week=20261129-kanji18/);
-assert.equal(JSON.parse(read('app-version.json')).build,'20261129.1');
+assert.match(index,/data-packs\.js\?v=20261114-ch10-deployfix&amp;fix=20261202-kanji22/);
+assert.match(index,/pwa-update-v303\.js\?v=20261114-ch10-deployfix&amp;fix=20261116&amp;week=20261202-kanji22/);
+assert.equal(JSON.parse(read('app-version.json')).build,'20261202.1');
 console.log('PASS kanji14: 10 photographed questions, 18 targets (13 straight, 5 wavy), context, okurigana, A4, iPad controls, old records, PWA.');

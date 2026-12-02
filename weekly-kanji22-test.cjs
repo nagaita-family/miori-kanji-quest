@@ -1,0 +1,42 @@
+// Regression: 2026-12-02 photograph, upper section only.
+const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
+const read=p=>fs.readFileSync(p,'utf8');
+const ctx=vm.createContext({window:{},console,document:{createElement:()=>({textContent:''}),head:{appendChild(){}},getElementById(){return null}}});
+const run=expression=>vm.runInContext(expression,ctx);
+for(const f of ['data-v10.js','data-v11-patch.js','data-packs.js'])run(read(f));
+const id='2026-12-02-kanji22-p55';
+assert.equal(run('CURRENT_KANJI_PACK_ID'),id);
+assert.equal(run('ACTIVE_KANJI_PACK_ID'),id);
+assert.equal(run('KANJI_PACKS.length'),13);
+const pack=JSON.parse(run('JSON.stringify(currentKanjiPack())'));
+assert.equal(pack.status,'current');
+assert.equal(pack.testDate,undefined);
+assert.equal(pack.stages.length,10);
+assert.equal(pack.schoolTest.length,10);
+assert.deepEqual(pack.stages.map(s=>s.answer+(s.okuri||'')),["大豆","育つ","消化","取り","時期","畑","終わり","豆","育む","消える"]);
+assert.deepEqual(pack.schoolTest.map(q=>q.map(s=>s.text).join('')),["だいずがはいったしょくひん。","じょうぶにそだつ。","しょうかによいしょくじ。","はこからとりだす。","はながさくじき。","はたけにみずをまく。","はじめとおわり。","まめまきをする。","こころをはぐくむ。","ひがきえる。"]);
+const expected=[["大豆","入った","食品"],["育つ"],["消化","食事"],["取り","出す"],["花","時期"],["畑","水"],["終わり"],["豆"],["心","育む"],["火","消える"]];
+const targets=pack.schoolTest.flat().filter(s=>s.lineType);
+assert.deepEqual(pack.schoolTest.map(q=>q.filter(s=>s.lineType).map(s=>s.answer)),expected);
+assert.equal(targets.length,18);
+assert.equal(targets.filter(s=>s.lineType==='straight').length,11);
+assert.deepEqual(targets.filter(s=>s.lineType==='wavy').map(s=>[s.text,s.answer,s.kanji,s.okuri]),[["はいった","入った","入","った"],["そだつ","育つ","育","つ"],["とり","取り","取","り"],["だす","出す","出","す"],["おわり","終わり","終","わり"],["はぐくむ","育む","育","む"],["きえる","消える","消","える"]]);
+for(const s of pack.stages){
+ assert.equal(s.chars.map(c=>c.char).join(''),s.answer);
+ assert.equal(s.readingParts.join(''),s.reading);
+ if(s.okuri)assert.ok(s.okuriChoices.includes(s.okuri));
+ assert.ok(!(s.before+s.after).includes(s.answer));
+}
+assert.deepEqual(pack.bonusWords,[]);
+assert.equal(run("kanjiPackById('2026-11-29-kanji18-p42').status"),'past');
+assert.equal(run("kanjiTestHistory().find(x=>x.testNo===14).score"),85);
+run(read('app-v235-paper-pdf.js'));
+const html=ctx.window.weeklyPaperHtmlV235(pack.stages);
+assert.equal((html.match(/print-mark straight/g)||[]).length,11);
+assert.equal((html.match(/print-mark wavy/g)||[]).length,7);
+for(const answer of expected.flat())assert.ok(!html.includes('>'+answer+'<'),'Answer exposed: '+answer);
+const index=read('index.html');
+assert.ok(index.includes('fix=20261202-kanji22'));
+assert.ok(index.includes('week=20261202-kanji22'));
+assert.equal(JSON.parse(read('app-version.json')).build,'20261202.1');
+console.log('PASS kanji22: 10 upper questions, 18 targets (11 straight, 7 wavy), context, suffixes, history, A4 and PWA.');

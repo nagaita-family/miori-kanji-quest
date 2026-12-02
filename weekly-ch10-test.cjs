@@ -8,9 +8,9 @@ const ctx=vm.createContext({window:{},console,document:{
 const run=code=>vm.runInContext(code,ctx);
 for(const f of ['data-v10.js','data-v11-patch.js','data-packs.js'])run(read(f));
 const id='2026-11-10-ch10-p30';
-assert.equal(run('CURRENT_KANJI_PACK_ID'),'2026-11-29-kanji18-p42');
-assert.equal(run('ACTIVE_KANJI_PACK_ID'),'2026-11-29-kanji18-p42');
-assert.equal(run('KANJI_PACKS.length'),12);
+assert.equal(run('CURRENT_KANJI_PACK_ID'),'2026-12-02-kanji22-p55');
+assert.equal(run('ACTIVE_KANJI_PACK_ID'),'2026-12-02-kanji22-p55');
+assert.equal(run('KANJI_PACKS.length'),13);
 // Run this fixture against its preserved historical pack, not the new current week.
 run("CURRENT_KANJI_PACK_ID='2026-11-10-ch10-p30';useKanjiPack(CURRENT_KANJI_PACK_ID)");
 const pack=JSON.parse(run('JSON.stringify(currentKanjiPack())'));
@@ -61,5 +61,5 @@ for(const answer of targets.flat())assert.ok(!html.includes('>'+answer+'<'),'Ans
 const index=read('index.html');
 assert.ok(index.includes('data-packs.js?v=20261114-ch10-deployfix'));
 assert.ok(index.includes('pwa-update-v303.js?v=20261114-ch10-deployfix'));
-assert.equal(JSON.parse(read('app-version.json')).build,'20261129.1');
+assert.equal(JSON.parse(read('app-version.json')).build,'20261202.1');
 console.log('PASS ch10: 10 questions, 15 targets including context kanji, 9 straight + 6 wavy, bonus excluded, A4 and history.');

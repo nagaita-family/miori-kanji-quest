@@ -11,9 +11,9 @@ const ctx = vm.createContext({window:{},console,document:{
 }});
 const run = code => vm.runInContext(code,ctx);
 for (const file of ['data-v10.js','data-v11-patch.js','data-packs.js']) run(read(file));
-assert.equal(run('CURRENT_KANJI_PACK_ID'),'2026-11-29-kanji18-p42');
-assert.equal(run('ACTIVE_KANJI_PACK_ID'),'2026-11-29-kanji18-p42');
-assert.equal(run('KANJI_PACKS.length'),12);
+assert.equal(run('CURRENT_KANJI_PACK_ID'),'2026-12-02-kanji22-p55');
+assert.equal(run('ACTIVE_KANJI_PACK_ID'),'2026-12-02-kanji22-p55');
+assert.equal(run('KANJI_PACKS.length'),13);
 const pack = JSON.parse(run("JSON.stringify(kanjiPackById('2026-10-31-p82'))"));
 assert.equal(pack.status,'past');
 assert.equal(pack.stages.length,10);
