@@ -53,5 +53,5 @@ for(const answer of expected.flat())assert.ok(!html.includes('>'+answer+'<'),'An
 const index=read('index.html');
 assert.ok(index.includes('fix=20261202-kanji22'));
 assert.ok(index.includes('week=20261202-kanji22'));
-assert.equal(JSON.parse(read('app-version.json')).build,'20261202.1');
+assert.equal(JSON.parse(read('app-version.json')).build,'20261202.2');
 console.log('PASS kanji18: 10 upper questions, 15 targets, context, okurigana, old records, A4 and PWA.');

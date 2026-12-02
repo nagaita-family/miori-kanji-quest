@@ -80,5 +80,5 @@ assert.match(school,/schoolControlV236\{grid-column:1;grid-row:2/,
 const index=read('index.html');
 assert.match(index,/data-packs\.js\?v=20261114-ch10-deployfix&amp;fix=20261202-kanji22/);
 assert.match(index,/pwa-update-v303\.js\?v=20261114-ch10-deployfix&amp;fix=20261116&amp;week=20261202-kanji22/);
-assert.equal(JSON.parse(read('app-version.json')).build,'20261202.1');
+assert.equal(JSON.parse(read('app-version.json')).build,'20261202.2');
 console.log('PASS kanji14: 10 photographed questions, 18 targets (13 straight, 5 wavy), context, okurigana, A4, iPad controls, old records, PWA.');
